@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/favicon.png" type="">
+
+  <title> Nyamsit - Dashboard </title>
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" integrity="sha512-CruCP+TD3yXzlvvijET8wV5WxxEh5H8P4cmz0RFbKK6FlZ2sYl3AEsKlLPHbniXKSrDdFewhbmBK5skbdsASbQ==" crossorigin="anonymous" />
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+  
+  <style>
+    /* Style tambahan untuk dashboard */
+    .dashboard_section {
+      padding: 75px 0;
+    }
+    .dashboard_section h2 {
+      margin-bottom: 30px;
+      font-weight: bold;
+    }
+    .dashboard_section .form_container {
+      padding: 30px;
+      background-color: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      margin-bottom: 40px;
+    }
+    .dashboard_section .table_container {
+      background-color: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+    .dashboard_section .table th,
+    .dashboard_section .table td {
+      vertical-align: middle;
+    }
+    .dashboard_section .btn1 {
+      display: inline-block;
+      padding: 10px 30px;
+      background-color: #ffbe33;
+      color: #ffffff;
+      border-radius: 5px;
+      border: 1px solid #ffbe33;
+    }
+    .dashboard_section .btn1:hover {
+      background-color: #e6aa20;
+      border-color: #e6aa20;
+    }
+    .dashboard_section .btn-danger {
+      padding: 5px 10px;
+      font-size: 14px;
+    }
+    .dashboard_section .btn-info {
+      padding: 5px 10px;
+      font-size: 14px;
+    }
+
+    /* KONTEN DISEMBUNYIKAN SECARA DEFAULT */
+    #admin-dashboard, #user-dashboard {
+      display: none;
+    }
+    
+    /* Box Statistik untuk Admin */
+    .stat-box {
+        background: #ffffff;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        text-align: center;
+        margin-bottom: 30px;
+        border: 1px solid #eee;
+    }
+    .stat-box h5 {
+        color: #555;
+        text-transform: uppercase;
+        font-size: 16px;
+    }
+    .stat-box h3 {
+        font-weight: 700;
+        font-size: 40px;
+        color: #ffbe33; /* Warna tema */
+        margin: 10px 0 0 0;
+    }
+
+  </style>
+</head>
+
+<body class="sub_page">
+
+  <div class="hero_area">
+    <div class="bg-box">
+      <img src="images/Rectangle 2.png" alt="">
+    </div>
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+          <a class="navbar-brand" href="index.html">
+            <span>
+              Nyamsit
+            </span>
+          </a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class=""> </span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav  mx-auto ">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="dashboard.html">Dashboard <span class="sr-only">(current)</span></a>
+              </li>
+            </ul>
+            <div class="user_option">
+              <a href="login.html" class="user_link" style="color: white; margin-right: 15px;">
+                <i class="fa fa-sign-out" aria-hidden="true"></i>
+                <span>Logout</span>
+              </a>
+              <a href="https://wa.me/6289684424271?text=Halo%20saya%20ingin%20order" class="order_online">
+                Order
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    </div>
+
+  <section class="dashboard_section layout_padding">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          
+          <div class="heading_container">
+            <h2 id="dashboard-title">Dashboard</h2>
+          </div>
+
+          <div id="admin-dashboard">
+            
+            <div class="row">
+              <div class="col-md-4">
+                <div class="stat-box">
+                  <h5>Total Penjual</h5>
+                  <h3>12</h3>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="stat-box">
+                  <h5>Pesanan Hari Ini</h5>
+                  <h3>45</h3>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="stat-box">
+                  <h5>Total Menu</h5>
+                  <h3>3</h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="form_container">
+              <h4>Tambah / Edit Menu</h4>
+              <form action="#" method="POST">
+                <div class="row">
+                  <div class="col-md-4">
+                    <div class="form-group">
+                      <label for="menuName">Nama Menu</label>
+                      <input type="text" class="form-control" id="menuName" placeholder="Contoh: Pangsit Chili Oil">
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="form-group">
+                      <label for="menuPrice">Harga (Rp)</label>
+                      <input type="number" class="form-control" id="menuPrice" placeholder="15000">
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="form-group">
+                      <label for="menuImage">Gambar</label>
+                      <input type="file" class="form-control-file" id="menuImage">
+                    </div>
+                  </div>
+                  <div class="col-md-2 d-flex align-items-end">
+                    <div class="form-group" style="width: 100%;">
+                      <button type="submit" class="btn1" style="width: 100%;">Simpan</button>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+            
+            <div class="table_container">
+              <h4>Daftar Menu Saat Ini</h4>
+              <table class="table table-striped table-hover">
+                <thead class="thead-dark">
+                  <tr>
+                    <th>ID</th>
+                    <th>Nama Menu</th>
+                    <th>Harga</th>
+                    <th>Gambar</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>Pangsit Chili Oil</td>
+                    <td>Rp 15.000</td>
+                    <td>f1.png</td>
+                    <td>
+                      <a href="#" class="btn btn-sm btn-info">Edit</a>
+                      <a href="#" class="btn btn-sm btn-danger">Hapus</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>Pangsit Saus Kacang</td>
+                    <td>Rp 13.000</td>
+                    <td>(Belum ada)</td>
+                    <td>
+                      <a href="#" class="btn btn-sm btn-info">Edit</a>
+                      <a href="#" class="btn btn-sm btn-danger">Hapus</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>Pangsit Kuah</td>
+                    <td>Rp 12.000</td>
+                    <td>(Belum ada)</td>
+                    <td>
+                      <a href="#" class="btn btn-sm btn-info">Edit</a>
+                      <a href="#" class="btn btn-sm btn-danger">Hapus</a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div id="user-dashboard">
+            <div class="form_container">
+              <h4>Edit Profil Pengguna</h4>
+              <p>Perbarui informasi Anda di bawah ini.</p>
+              <br>
+              <form action="#" method="POST">
+                <div class="form-group">
+                  <label for="userName">Nama Lengkap</label>
+                  <input type="text" class="form-control" id="userName" value="Nama Pengguna (dari DB)">
+                </div>
+                <div class="form-group">
+                  <label for="userEmail">Email</label>
+                  <input type="email" class="form-control" id="userEmail" value="email@pengguna.com">
+                </div>
+                <div class="form-group">
+                  <label for="userPhone">Nomor Telepon</label>
+                  <input type="text" class="form-control" id="userPhone" value="08123456789">
+                </div>
+                <div class="form-group">
+                  <label for="userAddress">Alamat</label>
+                  <textarea class="form-control" id="userAddress" rows="3">Jalan Kenangan No. 10</textarea>
+                </div>
+                <div class="form-group">
+                  <label for="userPassword">Ubah Password (Opsional)</label>
+                  <input type="password" class="form-control" id="userPassword" placeholder="Masukkan password baru">
+                </div>
+                <button type="submit" class="btn1">Simpan Perubahan</button>
+              </form>
+            </div>
+          </div>
+          <div id="error-message" style="display: none; text-align: center;">
+            <h3 style="color: red;">Akses Ditolak!</h3>
+            <p>Anda harus <a href="login.html" style="font-weight: bold; color: #ffbe33;">login</a> terlebih dahulu untuk melihat halaman ini.</p>
+          </div>
+          </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 footer-col">
+          <div class="footer_contact">
+            <h4>
+              Contact Us
+            </h4>
+            <div class="contact_link_box">
+              <a href="">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+                <span>
+                  Call 6289684424271
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 footer-col">
+          <div class="footer_detail">
+            <a href="" class="footer-logo">
+              Nyamsit
+            </a>
+            <p>
+              Coba Sekali Pasti Pengen Lagi
+            </p>
+            <div class="footer_social">
+              <a href="https://www.instagram.com/nyamsit_?igsh=MWUzMjRzY2dsYjlyZw==">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 footer-col">
+          <h4>
+            Opening Hours
+          </h4>
+          <p>
+            Everyday
+          </p>
+          <p>
+            10.00 Am - 10.00 Pm
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous">
+  </script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+  </script>
+  <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <script src="js/custom.js"></script>
+
+  <script>
+    // Fungsi kecil untuk mengambil parameter dari URL
+    function getURLParameter(name) {
+      name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+      var regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+      var results = regex.exec(location.search);
+      return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+    }
+
+    // Jalankan skrip ini saat halaman selesai dimuat
+    document.addEventListener('DOMContentLoaded', function() {
+      var role = getURLParameter('role');
+      
+      var adminContent = document.getElementById('admin-dashboard');
+      var userContent = document.getElementById('user-dashboard');
+      var errorContent = document.getElementById('error-message');
+      var dashboardTitle = document.getElementById('dashboard-title');
+
+      if (role === 'admin') {
+        dashboardTitle.innerHTML = 'Admin Dashboard';
+        if(adminContent) adminContent.style.display = 'block';
+      } else if (role === 'user') {
+        dashboardTitle.innerHTML = 'User Dashboard';
+        if(userContent) userContent.style.display = 'block';
+      } else {
+        // Jika tidak ada parameter 'role', sembunyikan judul dan tampilkan error
+        if(dashboardTitle) dashboardTitle.style.display = 'none';
+        if(errorContent) errorContent.style.display = 'block';
+      }
+    });
+  </script>
+  </body>
+
+</html>

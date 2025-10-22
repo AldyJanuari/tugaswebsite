@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/favicon.png" type="">
+
+  <title> Nyamsit - Login </title>
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" integrity="sha512-CruCP+TD3yXzlvvijET8wV5WxxEh5H8P4cmz0RFbKK6FlZ2sYl3AEsKlLPHbniXKSrDdFewhbmBK5skbdsASbQ==" crossorigin="anonymous" />
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+
+  <style>
+    /* Style tambahan untuk halaman login */
+    .login_section {
+      padding: 75px 0;
+    }
+    .login_section .form_container {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 45px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      border: 1px solid #ddd;
+    }
+    .login_section .form_container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-weight: bold;
+    }
+    .login_section .form-group {
+      margin-bottom: 20px;
+    }
+    .login_section .form-control {
+      height: 50px;
+      border-radius: 5px;
+    }
+    .login_section .btn_box {
+      text-align: center;
+    }
+    .login_section .btn_box .btn1 {
+      display: inline-block;
+      padding: 10px 45px;
+      background-color: #ffbe33; /* Warna tema dari CSS */
+      color: #ffffff;
+      border-radius: 5px;
+      border: 1px solid #ffbe33;
+      transition: all 0.3s;
+      text-transform: uppercase;
+    }
+    .login_section .btn_box .btn1:hover {
+      background-color: transparent;
+      color: #ffbe33;
+    }
+    
+    /* Style untuk pilihan role */
+    .role-selector label {
+      font-weight: 500;
+      margin-right: 15px;
+      margin-left: 5px;
+    }
+  </style>
+</head>
+
+<body class="sub_page">
+
+  <div class="hero_area">
+    <div class="bg-box">
+      <img src="images/Rectangle 2.png" alt="">
+    </div>
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+          <a class="navbar-brand" href="index.html">
+            <span>
+              Nyamsit
+            </span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class=""> </span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav  mx-auto ">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="dashboard.html">Dashboard</a>
+              </li>
+            </ul>
+            <div class="user_option">
+              <a href="login.html" class="user_link" style="color: white; margin-right: 15px;">
+                <i class="fa fa-user" aria-hidden="true"></i>
+                <span style="color: #ffbe33; font-weight: bold;">Login</span>
+              </a>
+              <a href="https://wa.me/6289684424271?text=Halo%20saya%20ingin%20order" class="order_online">
+                Order
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    </div>
+
+  <section class="login_section layout_padding">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="form_container">
+            <div class="heading_container heading_center">
+              <h2>
+                Login
+              </h2>
+            </div>
+            
+            <form id="loginForm"> 
+              
+              <div class="form-group role-selector">
+                <label>Login Sebagai:</label><br>
+                <input type="radio" id="role_admin" name="role" value="admin" required>
+                <label for="role_admin">Admin</label>
+                
+                <input type="radio" id="role_user" name="role" value="user" required>
+                <label for="role_user">User</label>
+              </div>
+              <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" class="form-control" id="username" placeholder="Masukkan username" required>
+              </div>
+              <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" class="form-control" id="password" placeholder="Masukkan password" required>
+              </div>
+              <div class="btn_box">
+                <button type="submit" class="btn1">
+                  Login
+                </button>
+              </div>
+            </form>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 footer-col">
+          <div class="footer_contact">
+            <h4>
+              Contact Us
+            </h4>
+            <div class="contact_link_box">
+              <a href="">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+                <span>
+                  Call 6289684424271
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 footer-col">
+          <div class="footer_detail">
+            <a href="" class="footer-logo">
+              Nyamsit
+            </a>
+            <p>
+              Coba Sekali Pasti Pengen Lagi
+            </p>
+            <div class="footer_social">
+              <a href="https://www.instagram.com/nyamsit_?igsh=MWUzMjRzY2dsYjlyZw==">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 footer-col">
+          <h4>
+            Opening Hours
+          </h4>
+          <p>
+            Everyday
+          </p>
+          <p>
+            10.00 Am - 10.00 Pm
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous">
+  </script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+  </script>
+  <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <script src="js/custom.js"></script>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(event) {
+      event.preventDefault(); // Mencegah form submit biasa
+      
+      // Ambil nilai radio button (role) yang dipilih
+      var selectedRole = document.querySelector('input[name="role"]:checked');
+      
+      if (selectedRole) {
+        var role = selectedRole.value;
+        // Arahkan ke dashboard dengan parameter role
+        // Contoh: dashboard.html?role=admin
+        window.location.href = 'dashboard.html?role=' + role;
+      } else {
+        alert('Silakan pilih role Anda (Admin atau User).');
+      }
+    });
+  </script>
+  </body>
+
+</html>
